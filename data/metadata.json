@@ -1,0 +1,8 @@
+{
+  "document": "ABB Manual.pdf",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "vector_dimension": 384,
+  "chunk_size": 3000,
+  "overlap": 300,
+  "number_of_chunks": 364
+}

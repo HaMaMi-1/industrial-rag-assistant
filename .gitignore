@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large/generated files
+*.bin
+*.safetensors
+
+# Local model/cache
+models/
+.cache/
+
+# Temporary files
+tmp/
+temp/
+
+# Source documents / installers
+documents/
