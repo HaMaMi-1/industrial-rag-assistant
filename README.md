@@ -106,7 +106,7 @@ industrial-rag-assistant/
 │
 ├── frontend/
 │   └── index.html
-│
+│   ├── streamlit_app.py
 ├── data/
 │   ├── chunks.json
 │   ├── index.faiss
