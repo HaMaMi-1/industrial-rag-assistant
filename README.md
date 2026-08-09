@@ -238,7 +238,34 @@ http://127.0.0.1:8000
 ```
 
 ### 7. Open the frontend
+### Streamlit Interface
 
+A Streamlit-based alternative frontend is also included in:
+
+`frontend/streamlit_app.py`
+
+The Streamlit interface provides:
+
+- Chat-style interface
+- Dark/light mode
+- Animated UI
+- Suggested questions
+- Conversation history
+- Source references
+- FastAPI backend integration
+
+To run the Streamlit interface:
+
+`streamlit run frontend/streamlit_app.py`
+
+The Streamlit application will normally be available at:
+
+`http://localhost:8501`
+
+The Streamlit interface and the custom `index.html` interface are two alternative frontends that use the same FastAPI backend and RAG pipeline.
+
+
+### HTML Interface
 Open:
 
 ```text
