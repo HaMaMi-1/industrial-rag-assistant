@@ -169,6 +169,7 @@ A browser-based interface allows users to submit questions and view:
 - Loading/typing state
 - Light and dark themes
 
+It can be accessed through HTML and also the Streamlit library. We have different processes for both of them for the frontend. Please check below.
 ---
 
 ## Running the Project
